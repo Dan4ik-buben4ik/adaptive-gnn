@@ -13,8 +13,9 @@ def softmax(x):
     exp_x = np.exp(x - np.max(x, axis=1, keepdims=True))
     return exp_x / np.sum(exp_x, axis=1, keepdims=True)
 
-def softmax_prime(x):
-    ...
+# def softmax_prime(x, y):
+#     dY = P * (dP - np.sum(dP * P, axis=-1, keepdims=True))
+#     dY = np.where(A, dScores, 0.0)
 
 
 def cross_entropy_loss(p, y, mask):
